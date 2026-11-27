@@ -20,7 +20,7 @@
     kualitas = 2 x (RSSI + 100), dibatasi 0-100 persen.
     Contoh: RSSI -50 dBm -> 100%, -70 dBm -> 60%, -90 dBm -> 20%.
 
-  Video penjelasan (60 detik): link menyusul setelah upload
+  Video penjelasan (60 detik): https://youtube.com/shorts/C60sY3YeO-A
   Repo: https://github.com/oerban70-cloud/pemantau-sinyal-wifi-oled
 */
 
