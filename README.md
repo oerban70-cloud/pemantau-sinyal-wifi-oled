@@ -9,7 +9,7 @@ sambil melihat angkanya berubah — dan tahu persis di sudut mana WiFi-mu paling
 kuat, dan di mana harus pindah router.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/C60sY3YeO-A
 
 ## Komponen
 
